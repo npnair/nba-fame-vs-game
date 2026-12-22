@@ -20126,3 +20126,393 @@ date,bref_id,player_name,production_score,fame_score,gap,quadrant,verdict
 2026-12-21,greenja05,Jalen Green,19.9,90.4,-70.5,Hype,Overrated
 2026-12-21,murrade01,Dejounte Murray,11.7,89.4,-77.7,Hype,Overrated
 2026-12-21,dybanaj01,AJ Dybantsa,6.2,92.7,-86.5,Hype,Overrated
+2026-12-22,salauti01,Tidjane Salaün,82.8,9.3,73.5,Hidden gems,Underrated
+2026-12-22,smithdr01,Dru Smith,74.6,1.3,73.3,Hidden gems,Underrated
+2026-12-22,goodwjo01,Jordan Goodwin,81.5,10.3,71.2,Hidden gems,Underrated
+2026-12-22,nelsogr02,Grant Nelson,67.6,3.6,64.0,Hidden gems,Underrated
+2026-12-22,portecr01,Craig Porter Jr.,65.6,2.3,63.3,Hidden gems,Underrated
+2026-12-22,williro04,Robert Williams,86.9,27.2,59.7,Hidden gems,Underrated
+2026-12-22,smallja01,Javon Small,75.6,16.2,59.4,Hidden gems,Underrated
+2026-12-22,kalkbry01,Ryan Kalkbrenner,72.5,17.0,55.5,Hidden gems,Underrated
+2026-12-22,willima07,Mark Williams,74.8,20.1,54.7,Hidden gems,Underrated
+2026-12-22,cryerlj01,LJ Cryer,55.8,2.8,53.0,Hidden gems,Underrated
+2026-12-22,carteje01,Jevon Carter,57.1,4.4,52.7,Hidden gems,Underrated
+2026-12-22,mcgowbr01,Bryce McGowens,60.7,8.7,52.0,Hidden gems,Underrated
+2026-12-22,slawsja01,Jalen Slawson,80.7,29.6,51.1,Hidden gems,Underrated
+2026-12-22,mccontj01,T.J. McConnell,68.4,19.5,48.9,Hidden gems,Underrated
+2026-12-22,jacksis01,Isaiah Jackson,66.1,17.2,48.9,Hidden gems,Underrated
+2026-12-22,reedpa01,Paul Reed,85.3,37.0,48.3,Hidden gems,Underrated
+2026-12-22,gilleco01,Collin Gillespie,84.8,36.8,48.0,Hidden gems,Underrated
+2026-12-22,willike04,Kenrich Williams,65.0,17.5,47.5,Hidden gems,Underrated
+2026-12-22,jacksqu01,Quenton Jackson,63.8,16.7,47.1,Hidden gems,Underrated
+2026-12-22,huffja01,Jay Huff,56.6,10.5,46.1,Hidden gems,Underrated
+2026-12-22,millejo02,Jordan Miller,54.5,9.5,45.0,Hidden gems,Underrated
+2026-12-22,mashaja01,Jahmai Mashack,44.5,0.5,44.0,Under the radar,Underrated
+2026-12-22,greenja02,Javonte Green,65.8,23.1,42.7,Hidden gems,Underrated
+2026-12-22,sheppre01,Reed Sheppard,85.9,43.4,42.5,Hidden gems,Underrated
+2026-12-22,blackle01,Leaky Black,57.8,15.7,42.1,Hidden gems,Underrated
+2026-12-22,pullizy01,Zyon Pullin,68.4,26.7,41.7,Hidden gems,Underrated
+2026-12-22,berinjo01,Joan Beringer,87.4,46.8,40.6,Hidden gems,Underrated
+2026-12-22,fontesi01,Simone Fontecchio,52.2,11.6,40.6,Hidden gems,Underrated
+2026-12-22,anderch02,Christian Anderson Jr.,62.0,21.9,40.1,Hidden gems,Underrated
+2026-12-22,wallaca01,Cason Wallace,72.8,34.4,38.4,Hidden gems,Underrated
+2026-12-22,sharpda01,Day'Ron Sharpe,79.2,40.9,38.3,Hidden gems,Underrated
+2026-12-22,mclaujo01,Jordan McLaughlin,58.9,20.6,38.3,Hidden gems,Underrated
+2026-12-22,hausesa01,Sam Hauser,73.5,36.0,37.5,Hidden gems,Underrated
+2026-12-22,onealro01,Royce O'Neale,56.0,19.0,37.0,Hidden gems,Underrated
+2026-12-22,stirtbe01,Bennett Stirtz,79.7,42.9,36.8,Hidden gems,Underrated
+2026-12-22,battlja01,Jamison Battle,60.7,25.4,35.3,Hidden gems,Underrated
+2026-12-22,nancela02,Larry Nance Jr.,62.7,27.8,34.9,Hidden gems,Underrated
+2026-12-22,bryanth01,Thomas Bryant,46.5,11.8,34.7,Under the radar,Underrated
+2026-12-22,ighodos01,Oso Ighodaro,52.4,17.7,34.7,Hidden gems,Underrated
+2026-12-22,toppiob01,Obi Toppin,73.3,39.1,34.2,Hidden gems,Underrated
+2026-12-22,allenja01,Jarrett Allen,84.1,50.4,33.7,Stars,Underrated
+2026-12-22,bridgmi02,Miles Bridges,84.3,50.9,33.4,Stars,Underrated
+2026-12-22,dunnry01,Ryan Dunn,44.0,10.8,33.2,Under the radar,Underrated
+2026-12-22,willija07,Jaylin Williams,66.8,33.7,33.1,Hidden gems,Underrated
+2026-12-22,wagnemo01,Moritz Wagner,68.1,35.5,32.6,Hidden gems,Underrated
+2026-12-22,jovicni01,Nikola Jović,63.0,30.6,32.4,Hidden gems,Underrated
+2026-12-22,aldamsa01,Santi Aldama,63.2,31.4,31.8,Hidden gems,Underrated
+2026-12-22,claxtni01,Nic Claxton,62.5,31.6,30.9,Hidden gems,Underrated
+2026-12-22,jonestr01,Tre Jones,79.9,49.1,30.8,Hidden gems,Underrated
+2026-12-22,clarkja02,Jaylen Clark,49.1,18.3,30.8,Under the radar,Underrated
+2026-12-22,diabamo01,Moussa Diabaté,83.0,53.5,29.5,Stars,Underrated
+2026-12-22,kornelu01,Luke Kornet,80.2,51.2,29.0,Stars,Underrated
+2026-12-22,leverca01,Caris LeVert,41.6,13.1,28.5,Under the radar,Underrated
+2026-12-22,garzalu01,Luka Garza,73.0,44.7,28.3,Hidden gems,Underrated
+2026-12-22,durenja01,Jalen Duren,96.4,68.1,28.3,Stars,Underrated
+2026-12-22,marshna01,Naji Marshall,43.7,15.4,28.3,Under the radar,Underrated
+2026-12-22,lylestr01,Trey Lyles,78.1,50.1,28.0,Stars,Underrated
+2026-12-22,okongon01,Onyeka Okongwu,77.9,49.9,28.0,Hidden gems,Underrated
+2026-12-22,hayesja02,Jaxson Hayes,66.6,39.1,27.5,Hidden gems,Underrated
+2026-12-22,beysa01,Saddiq Bey,59.4,32.1,27.3,Hidden gems,Underrated
+2026-12-22,kennalu01,Luke Kennard,51.2,24.2,27.0,Hidden gems,Underrated
+2026-12-22,mcbrimi01,Miles McBride,58.6,31.9,26.7,Hidden gems,Underrated
+2026-12-22,pottemi01,Micah Potter,34.2,7.7,26.5,Under the radar,Underrated
+2026-12-22,landajo01,Jock Landale,47.8,21.3,26.5,Under the radar,Underrated
+2026-12-22,batumni01,Nicolas Batum,33.7,7.2,26.5,Under the radar,Underrated
+2026-12-22,elliske01,Keon Ellis,32.1,6.7,25.4,Under the radar,Underrated
+2026-12-22,tysonja01,Jaylon Tyson,39.3,14.7,24.6,Under the radar,Fairly rated
+2026-12-22,milleba01,Baba Miller,41.1,16.5,24.6,Under the radar,Fairly rated
+2026-12-22,merrisa01,Sam Merrill,56.8,32.4,24.4,Hidden gems,Fairly rated
+2026-12-22,vanvlfr01,Fred VanVleet,90.7,66.6,24.1,Stars,Fairly rated
+2026-12-22,vucevni01,Nikola Vučević,64.8,41.1,23.7,Hidden gems,Fairly rated
+2026-12-22,thompau01,Ausar Thompson,93.8,70.2,23.6,Stars,Fairly rated
+2026-12-22,holmgch01,Chet Holmgren,94.6,71.0,23.6,Stars,Fairly rated
+2026-12-22,bambamo01,Mo Bamba,78.7,55.5,23.2,Stars,Fairly rated
+2026-12-22,allengr01,Grayson Allen,82.3,59.1,23.2,Stars,Fairly rated
+2026-12-22,banede01,Desmond Bane,85.1,62.2,22.9,Stars,Fairly rated
+2026-12-22,watfotr01,Trendon Watford,30.1,7.5,22.6,Under the radar,Fairly rated
+2026-12-22,jacksgg01,GG Jackson II,25.7,3.1,22.6,Under the radar,Fairly rated
+2026-12-22,martica02,Caleb Martin,62.0,39.6,22.4,Hidden gems,Fairly rated
+2026-12-22,martial01,Alijah Martin,28.3,6.2,22.1,Under the radar,Fairly rated
+2026-12-22,smithto05,Tolu Smith,25.4,3.9,21.5,Under the radar,Fairly rated
+2026-12-22,easonta01,Tari Eason,48.8,27.5,21.3,Under the radar,Fairly rated
+2026-12-22,gueyemo02,Mouhamed Gueye,27.5,6.4,21.1,Under the radar,Fairly rated
+2026-12-22,smithja05,Jabari Smith Jr.,63.5,42.4,21.1,Hidden gems,Fairly rated
+2026-12-22,strawju01,Julian Strawther,23.7,2.6,21.1,Under the radar,Fairly rated
+2026-12-22,joeis01,Isaiah Joe,83.3,62.7,20.6,Stars,Fairly rated
+2026-12-22,knuepko01,Kon Knueppel,92.3,72.0,20.3,Stars,Fairly rated
+2026-12-22,hieldbu01,Buddy Hield,87.7,67.6,20.1,Stars,Fairly rated
+2026-12-22,clingdo01,Donovan Clingan,93.3,73.3,20.0,Stars,Fairly rated
+2026-12-22,postqu01,Quinten Post,29.0,9.8,19.2,Under the radar,Fairly rated
+2026-12-22,kolekty01,Tyler Kolek,60.7,41.6,19.1,Hidden gems,Fairly rated
+2026-12-22,thompam01,Amen Thompson,91.3,72.8,18.5,Stars,Fairly rated
+2026-12-22,hollaro01,Ron Holland,26.7,8.2,18.5,Under the radar,Fairly rated
+2026-12-22,okogijo01,Josh Okogie,22.6,4.1,18.5,Under the radar,Fairly rated
+2026-12-22,harteis01,Isaiah Hartenstein,86.1,67.9,18.2,Stars,Fairly rated
+2026-12-22,gaffoda01,Daniel Gafford,70.7,53.2,17.5,Stars,Fairly rated
+2026-12-22,millele01,Leonard Miller,26.0,8.5,17.5,Under the radar,Fairly rated
+2026-12-22,vassede01,Devin Vassell,73.8,56.8,17.0,Stars,Fairly rated
+2026-12-22,paytoga02,Gary Payton II,57.6,40.6,17.0,Hidden gems,Fairly rated
+2026-12-22,ejiofzu01,Zuby Ejiofor,45.5,29.3,16.2,Under the radar,Fairly rated
+2026-12-22,porteke02,Kevin Porter Jr.,67.9,52.7,15.2,Stars,Fairly rated
+2026-12-22,willigr01,Grant Williams,29.3,14.4,14.9,Under the radar,Fairly rated
+2026-12-22,mobleev01,Evan Mobley,89.5,74.8,14.7,Stars,Fairly rated
+2026-12-22,poeltja01,Jakob Poeltl,61.7,47.3,14.4,Hidden gems,Fairly rated
+2026-12-22,moodymo01,Moses Moody,48.1,33.9,14.2,Under the radar,Fairly rated
+2026-12-22,walteja01,Ja'Kobe Walter,40.4,26.5,13.9,Under the radar,Fairly rated
+2026-12-22,queende01,Derik Queen,50.1,36.5,13.6,Hidden gems,Fairly rated
+2026-12-22,richawi02,Will Richard,27.2,13.6,13.6,Under the radar,Fairly rated
+2026-12-22,richaja02,Jase Richardson,18.3,4.9,13.4,Under the radar,Fairly rated
+2026-12-22,sengual01,Alperen Şengün,97.9,84.6,13.3,Stars,Fairly rated
+2026-12-22,johnsja05,Jalen Johnson,94.1,81.0,13.1,Stars,Fairly rated
+2026-12-22,champju01,Justin Champagnie,43.2,30.3,12.9,Under the radar,Fairly rated
+2026-12-22,shannte01,Terrence Shannon Jr.,69.2,56.3,12.9,Stars,Fairly rated
+2026-12-22,thybuma01,Matisse Thybulle,90.7,77.9,12.8,Stars,Fairly rated
+2026-12-22,baglema01,Marvin Bagley III,50.4,37.8,12.6,Hidden gems,Fairly rated
+2026-12-22,krejcvi01,Vít Krejčí,23.4,11.1,12.3,Under the radar,Fairly rated
+2026-12-22,colliis01,Isaiah Collier,18.8,6.9,11.9,Under the radar,Fairly rated
+2026-12-22,quetane01,Neemias Queta,88.7,77.1,11.6,Stars,Fairly rated
+2026-12-22,daniedy01,Dyson Daniels,88.9,77.6,11.3,Stars,Fairly rated
+2026-12-22,champju02,Julian Champagnie,69.4,58.4,11.0,Stars,Fairly rated
+2026-12-22,murraja01,Jamal Murray,97.4,86.4,11.0,Stars,Fairly rated
+2026-12-22,carusal01,Alex Caruso,76.6,65.8,10.8,Stars,Fairly rated
+2026-12-22,prospol01,Olivier-Maxence Prosper,14.7,4.6,10.1,Under the radar,Fairly rated
+2026-12-22,huertke01,Kevin Huerter,42.9,32.9,10.0,Under the radar,Fairly rated
+2026-12-22,jaqueja01,Jaime Jaquez Jr.,55.5,45.5,10.0,Hidden gems,Fairly rated
+2026-12-22,jamessi01,Sion James,15.4,5.7,9.7,Under the radar,Fairly rated
+2026-12-22,divindo01,Donte DiVincenzo,70.4,60.7,9.7,Stars,Fairly rated
+2026-12-22,jeromty01,Ty Jerome,92.0,82.3,9.7,Stars,Fairly rated
+2026-12-22,robindu01,Duncan Robinson,67.1,57.8,9.3,Stars,Fairly rated
+2026-12-22,quickim01,Immanuel Quickley,88.4,79.2,9.2,Stars,Fairly rated
+2026-12-22,jakucka01,Kasparas Jakučionis,30.1,21.1,9.0,Under the radar,Fairly rated
+2026-12-22,murraco01,Collin Murray-Boyles,64.3,55.3,9.0,Stars,Fairly rated
+2026-12-22,maxeyty01,Tyrese Maxey,97.7,88.9,8.8,Stars,Fairly rated
+2026-12-22,carlsbr01,Branden Carlson,10.0,1.5,8.5,Under the radar,Fairly rated
+2026-12-22,wadede01,Dean Wade,50.6,42.2,8.4,Hidden gems,Fairly rated
+2026-12-22,dasiltr01,Tristan Da Silva,54.8,46.5,8.3,Hidden gems,Fairly rated
+2026-12-22,wagnefr01,Franz Wagner,85.6,77.4,8.2,Stars,Fairly rated
+2026-12-22,cunnica01,Cade Cunningham,98.2,90.2,8.0,Stars,Fairly rated
+2026-12-22,tomlina01,Nae'Qwan Tomlin,21.6,14.1,7.5,Under the radar,Fairly rated
+2026-12-22,diawamo01,Mohamed Diawara,15.2,8.0,7.2,Under the radar,Fairly rated
+2026-12-22,traorno01,Nolan Traoré,18.0,11.3,6.7,Under the radar,Fairly rated
+2026-12-22,mitchdo01,Donovan Mitchell,95.1,88.4,6.7,Stars,Fairly rated
+2026-12-22,sandeko01,Kobe Sanders,11.3,5.1,6.2,Under the radar,Fairly rated
+2026-12-22,colliza01,Zach Collins,11.6,5.4,6.2,Under the radar,Fairly rated
+2026-12-22,halibty01,Tyrese Haliburton,93.1,87.1,6.0,Stars,Fairly rated
+2026-12-22,butleji01,Jimmy Butler,93.6,87.7,5.9,Stars,Fairly rated
+2026-12-22,wellsja01,Jaylen Wells,32.4,27.0,5.4,Under the radar,Fairly rated
+2026-12-22,mamuksa01,Sandro Mamukelashvili,69.9,64.5,5.4,Stars,Fairly rated
+2026-12-22,markkla01,Lauri Markkanen,72.2,66.8,5.4,Stars,Fairly rated
+2026-12-22,johnsch06,Chaney Johnson,6.2,1.0,5.2,Under the radar,Fairly rated
+2026-12-22,achiupr01,Precious Achiuwa,29.8,24.7,5.1,Under the radar,Fairly rated
+2026-12-22,sensabr01,Brice Sensabaugh,33.4,28.3,5.1,Under the radar,Fairly rated
+2026-12-22,bridgmi01,Mikal Bridges,76.3,71.5,4.8,Stars,Fairly rated
+2026-12-22,simsje01,Jericho Sims,6.9,2.1,4.8,Under the radar,Fairly rated
+2026-12-22,leonaka01,Kawhi Leonard,99.0,94.3,4.7,Stars,Fairly rated
+2026-12-22,alexani01,Nickeil Alexander-Walker,75.3,70.7,4.6,Stars,Fairly rated
+2026-12-22,barnesc01,Scottie Barnes,96.9,92.3,4.6,Stars,Fairly rated
+2026-12-22,thomame01,Meleek Thomas,39.6,35.2,4.4,Under the radar,Fairly rated
+2026-12-22,dixjo01,Josh Dix,5.1,0.8,4.3,Under the radar,Fairly rated
+2026-12-22,plowdda01,Daeqwon Plowden,4.1,0.0,4.1,Under the radar,Fairly rated
+2026-12-22,gilgesh01,Shai Gilgeous-Alexander,99.2,95.1,4.1,Stars,Fairly rated
+2026-12-22,rolliry01,Ryan Rollins,47.6,43.7,3.9,Under the radar,Fairly rated
+2026-12-22,wareke01,Kel'el Ware,65.3,61.7,3.6,Stars,Fairly rated
+2026-12-22,hendrta01,Taylor Hendricks,26.2,22.9,3.3,Under the radar,Fairly rated
+2026-12-22,nurkiju01,Jusuf Nurkić,64.5,61.2,3.3,Stars,Fairly rated
+2026-12-22,kesslwa01,Walker Kessler,90.2,86.9,3.3,Stars,Fairly rated
+2026-12-22,jokicni01,Nikola Jokić,99.7,96.4,3.3,Stars,Fairly rated
+2026-12-22,avdijde01,Deni Avdija,96.7,93.6,3.1,Stars,Fairly rated
+2026-12-22,filipky01,Kyle Filipowski,31.1,28.0,3.1,Under the radar,Fairly rated
+2026-12-22,cartewe01,Wendell Carter Jr.,49.9,47.0,2.9,Under the radar,Fairly rated
+2026-12-22,kispeco01,Corey Kispert,36.2,33.4,2.8,Under the radar,Fairly rated
+2026-12-22,wembavi01,Victor Wembanyama,100.0,97.4,2.6,Stars,Fairly rated
+2026-12-22,sassema01,Marcus Sasser,5.7,3.3,2.4,Under the radar,Fairly rated
+2026-12-22,doncilu01,Luka Dončić,99.5,97.2,2.3,Stars,Fairly rated
+2026-12-22,bitadgo01,Goga Bitadze,38.3,36.2,2.1,Under the radar,Fairly rated
+2026-12-22,siakapa01,Pascal Siakam,77.6,75.6,2.0,Stars,Fairly rated
+2026-12-22,tatumja01,Jayson Tatum,98.7,96.7,2.0,Stars,Fairly rated
+2026-12-22,cainja01,Jamal Cain,2.1,0.3,1.8,Under the radar,Fairly rated
+2026-12-22,mitchaj01,Ajay Mitchell,71.0,69.2,1.8,Stars,Fairly rated
+2026-12-22,townska01,Karl-Anthony Towns,95.6,93.8,1.8,Stars,Fairly rated
+2026-12-22,banchpa01,Paolo Banchero,79.4,78.1,1.3,Stars,Fairly rated
+2026-12-22,willizi01,Zion Williamson,92.5,91.3,1.2,Stars,Fairly rated
+2026-12-22,spencca01,Cam Spencer,90.5,89.5,1.0,Stars,Fairly rated
+2026-12-22,sharpsh01,Shaedon Sharpe,27.0,26.2,0.8,Under the radar,Fairly rated
+2026-12-22,kentja01,Jayson Kent,15.9,15.2,0.7,Under the radar,Fairly rated
+2026-12-22,braunch01,Christian Braun,37.8,37.3,0.5,Under the radar,Fairly rated
+2026-12-22,castlst01,Stephon Castle,89.2,88.7,0.5,Stars,Fairly rated
+2026-12-22,johnsca02,Cameron Johnson,40.6,40.1,0.5,Under the radar,Fairly rated
+2026-12-22,walkeja02,Jarace Walker,12.3,12.1,0.2,Under the radar,Fairly rated
+2026-12-22,ruperra01,Rayan Rupert,1.8,1.8,0.0,Under the radar,Fairly rated
+2026-12-22,loveca01,Caleb Love,9.0,9.0,0.0,Under the radar,Fairly rated
+2026-12-22,murrakr01,Kris Murray,44.2,44.2,0.0,Under the radar,Fairly rated
+2026-12-22,sarral01,Alex Sarr,59.9,60.2,-0.3,Stars,Fairly rated
+2026-12-22,boozeca02,Cameron Boozer,82.5,82.8,-0.3,Stars,Fairly rated
+2026-12-22,hezonma01,Mario Hezonja,28.3,28.8,-0.5,Under the radar,Fairly rated
+2026-12-22,bogdabo01,Bogdan Bogdanović,30.1,30.8,-0.7,Under the radar,Fairly rated
+2026-12-22,missiyv01,Yves Missi,23.9,24.9,-1.0,Under the radar,Fairly rated
+2026-12-22,hylanbo01,Bones Hyland,81.0,82.0,-1.0,Stars,Fairly rated
+2026-12-22,antetgi01,Giannis Antetokounmpo,98.5,99.5,-1.0,Stars,Fairly rated
+2026-12-22,ballla01,LaMelo Ball,94.9,96.1,-1.2,Stars,Fairly rated
+2026-12-22,whitede01,Derrick White,92.8,94.1,-1.3,Stars,Fairly rated
+2026-12-22,grantje01,Jerami Grant,58.4,59.9,-1.5,Stars,Fairly rated
+2026-12-22,edwaran01,Anthony Edwards,96.1,97.7,-1.6,Stars,Fairly rated
+2026-12-22,holidjr01,Jrue Holiday,83.8,85.6,-1.8,Stars,Fairly rated
+2026-12-22,davisan02,Anthony Davis,97.2,99.0,-1.8,Stars,Fairly rated
+2026-12-22,pritcpa01,Payton Pritchard,80.5,82.5,-2.0,Stars,Fairly rated
+2026-12-22,watkija01,Jamir Watkins,8.0,10.0,-2.0,Under the radar,Fairly rated
+2026-12-22,murphtr02,Trey Murphy III,84.6,86.6,-2.0,Stars,Fairly rated
+2026-12-22,bookede01,Devin Booker,87.9,90.0,-2.1,Stars,Fairly rated
+2026-12-22,mccolcj01,CJ McCollum,55.0,57.3,-2.3,Stars,Fairly rated
+2026-12-22,brazitr01,Trevon Brazile,31.6,33.9,-2.3,Under the radar,Fairly rated
+2026-12-22,robinmi01,Mitchell Robinson,81.7,84.1,-2.4,Stars,Fairly rated
+2026-12-22,walshjo01,Jordan Walsh,46.8,49.6,-2.8,Under the radar,Fairly rated
+2026-12-22,hardati02,Tim Hardaway Jr.,35.7,38.6,-2.9,Under the radar,Fairly rated
+2026-12-22,philola01,Labaron Philon Jr.,11.8,14.9,-3.1,Under the radar,Fairly rated
+2026-12-22,powelno01,Norman Powell,64.0,67.1,-3.1,Stars,Fairly rated
+2026-12-22,hardeja01,James Harden,91.5,94.6,-3.1,Stars,Fairly rated
+2026-12-22,podzibr01,Brandin Podziemski,68.9,72.2,-3.3,Stars,Fairly rated
+2026-12-22,collijo01,John Collins,41.9,45.2,-3.3,Under the radar,Fairly rated
+2026-12-22,clownno01,Noah Clowney,12.6,15.9,-3.3,Under the radar,Fairly rated
+2026-12-22,dosunay01,Ayo Dosunmu,77.1,80.7,-3.6,Stars,Fairly rated
+2026-12-22,curryst01,Stephen Curry,95.9,99.7,-3.8,Stars,Fairly rated
+2026-12-22,adebaba01,Bam Adebayo,91.8,95.6,-3.8,Stars,Fairly rated
+2026-12-22,duranke01,Kevin Durant,95.4,99.2,-3.8,Stars,Fairly rated
+2026-12-22,sheppbe01,Ben Sheppard,8.2,12.1,-3.9,Under the radar,Fairly rated
+2026-12-22,suggsja01,Jalen Suggs,66.3,70.4,-4.1,Stars,Fairly rated
+2026-12-22,jonessp01,Spencer Jones,15.7,19.8,-4.1,Under the radar,Fairly rated
+2026-12-22,greenaj01,A.J. Green,8.5,12.9,-4.4,Under the radar,Fairly rated
+2026-12-22,willipa01,Patrick Williams,14.4,18.8,-4.4,Under the radar,Fairly rated
+2026-12-22,sabondo01,Domantas Sabonis,78.9,83.3,-4.4,Stars,Fairly rated
+2026-12-22,reaveau01,Austin Reaves,86.6,91.0,-4.4,Stars,Fairly rated
+2026-12-22,simonan01,Anfernee Simons,33.2,37.8,-4.6,Under the radar,Fairly rated
+2026-12-22,hawkijo01,Jordan Hawkins,27.8,32.6,-4.8,Under the radar,Fairly rated
+2026-12-22,coulibi01,Bilal Coulibaly,16.7,21.6,-4.9,Under the radar,Fairly rated
+2026-12-22,meltode01,De'Anthony Melton,35.2,40.4,-5.2,Under the radar,Fairly rated
+2026-12-22,brunsja01,Jalen Brunson,89.7,94.9,-5.2,Stars,Fairly rated
+2026-12-22,poweldr01,Drake Powell,0.3,5.9,-5.6,Under the radar,Fairly rated
+2026-12-22,jamesle01,LeBron James,94.3,100.0,-5.7,Stars,Fairly rated
+2026-12-22,chrisma02,Max Christie,25.2,31.1,-5.9,Under the radar,Fairly rated
+2026-12-22,matkoka01,Karlo Matković,17.0,23.1,-6.1,Under the radar,Fairly rated
+2026-12-22,blackan01,Anthony Black,57.3,63.5,-6.2,Stars,Fairly rated
+2026-12-22,jonesty01,Tyus Jones,13.9,20.3,-6.4,Under the radar,Fairly rated
+2026-12-22,jenkida01,Daniss Jenkins,49.4,56.0,-6.6,Hype,Fairly rated
+2026-12-22,nancepe01,Pete Nance,6.7,13.4,-6.7,Under the radar,Fairly rated
+2026-12-22,embiijo01,Joel Embiid,86.4,93.1,-6.7,Stars,Fairly rated
+2026-12-22,flaggco01,Cooper Flagg,90.0,96.9,-6.9,Stars,Fairly rated
+2026-12-22,horfoal01,Al Horford,51.4,58.6,-7.2,Stars,Fairly rated
+2026-12-22,maluakh01,Khaman Maluach,36.8,44.0,-7.2,Under the radar,Fairly rated
+2026-12-22,foxde01,De'Aaron Fox,76.1,83.5,-7.4,Stars,Fairly rated
+2026-12-22,santogu01,Gui Santos,38.8,46.3,-7.5,Under the radar,Fairly rated
+2026-12-22,sextoco01,Collin Sexton,47.0,54.5,-7.5,Hype,Fairly rated
+2026-12-22,mcdanja02,Jaden McDaniels,74.0,81.7,-7.7,Stars,Fairly rated
+2026-12-22,johnske04,Keldon Johnson,53.0,60.7,-7.7,Stars,Fairly rated
+2026-12-22,harrito02,Tobias Harris,71.5,79.4,-7.9,Stars,Fairly rated
+2026-12-22,camarto01,Toumani Camara,51.7,59.6,-7.9,Stars,Fairly rated
+2026-12-22,brownja02,Jaylen Brown,83.5,91.8,-8.3,Stars,Fairly rated
+2026-12-22,hartjo01,Josh Hart,77.4,85.9,-8.5,Stars,Fairly rated
+2026-12-22,proctty01,Tyrese Proctor,13.4,22.1,-8.7,Under the radar,Fairly rated
+2026-12-22,gardnmy01,Myron Gardner,17.2,26.0,-8.8,Under the radar,Fairly rated
+2026-12-22,diengou01,Ousmane Dieng,13.1,22.1,-9.0,Under the radar,Fairly rated
+2026-12-22,georgke01,Keyonte George,59.6,68.6,-9.0,Stars,Fairly rated
+2026-12-22,zubaciv01,Ivica Zubac,44.7,54.0,-9.3,Hype,Fairly rated
+2026-12-22,raynama01,Maxime Raynaud,14.9,24.4,-9.5,Under the radar,Fairly rated
+2026-12-22,claytwa01,Walter Clayton,20.3,30.1,-9.8,Under the radar,Fairly rated
+2026-12-22,graveal01,Allen Graves,38.3,48.1,-9.8,Under the radar,Fairly rated
+2026-12-22,maraad01,Aday Mara,71.2,81.2,-10.0,Stars,Fairly rated
+2026-12-22,randlju01,Julius Randle,69.7,79.9,-10.2,Stars,Fairly rated
+2026-12-22,sheadja01,Jamal Shead,19.5,29.8,-10.3,Under the radar,Fairly rated
+2026-12-22,irvinky01,Kyrie Irving,88.2,98.5,-10.3,Stars,Fairly rated
+2026-12-22,youngtr01,Trae Young,76.9,87.4,-10.5,Stars,Fairly rated
+2026-12-22,rileywi01,Will Riley,3.1,13.9,-10.8,Under the radar,Fairly rated
+2026-12-22,giddejo01,Josh Giddey,74.3,85.3,-11.0,Stars,Fairly rated
+2026-12-22,lillada01,Damian Lillard,87.1,98.2,-11.1,Stars,Fairly rated
+2026-12-22,whiteco01,Coby White,46.0,57.1,-11.1,Hype,Fairly rated
+2026-12-22,willico04,Cody Williams,0.0,12.1,-12.1,Under the radar,Fairly rated
+2026-12-22,gonzahu01,Hugo González,24.7,37.3,-12.6,Under the radar,Fairly rated
+2026-12-22,willibr03,Brandon Williams,49.6,62.5,-12.9,Hype,Fairly rated
+2026-12-22,mykhasv01,Svi Mykhailiuk,20.1,33.2,-13.1,Under the radar,Fairly rated
+2026-12-22,okorois01,Isaac Okoro,10.8,23.9,-13.1,Under the radar,Fairly rated
+2026-12-22,portemi01,Michael Porter Jr.,82.0,95.4,-13.4,Stars,Fairly rated
+2026-12-22,herroty01,Tyler Herro,71.7,85.1,-13.4,Stars,Fairly rated
+2026-12-22,carrica01,Bub Carrington,4.9,18.5,-13.6,Under the radar,Fairly rated
+2026-12-22,harpedy01,Dylan Harper,78.4,92.0,-13.6,Stars,Fairly rated
+2026-12-22,dickgr01,Gradey Dick,8.7,22.6,-13.9,Under the radar,Fairly rated
+2026-12-22,jacksja02,Jaren Jackson Jr.,37.5,51.4,-13.9,Hype,Fairly rated
+2026-12-22,bassech01,Charles Bassey,60.4,74.3,-13.9,Stars,Fairly rated
+2026-12-22,cowarce01,Cedric Coward,72.0,86.1,-14.1,Stars,Fairly rated
+2026-12-22,anunoog01,OG Anunoby,75.8,90.5,-14.7,Stars,Fairly rated
+2026-12-22,georgpa01,Paul George,81.2,95.9,-14.7,Stars,Fairly rated
+2026-12-22,ingrabr01,Brandon Ingram,60.2,75.1,-14.9,Stars,Fairly rated
+2026-12-22,willizi02,Ziaire Williams,36.5,51.7,-15.2,Hype,Fairly rated
+2026-12-22,burribr01,Brayden Burries,48.3,64.0,-15.7,Hype,Fairly rated
+2026-12-22,shamela01,Landry Shamet,53.7,69.7,-16.0,Stars,Fairly rated
+2026-12-22,moranja01,Ja Morant,75.1,91.5,-16.4,Stars,Fairly rated
+2026-12-22,cliffni01,Nique Clifford,1.3,18.0,-16.7,Under the radar,Fairly rated
+2026-12-22,goberru01,Rudy Gobert,67.4,84.3,-16.9,Stars,Fairly rated
+2026-12-22,nembhan01,Andrew Nembhard,31.9,48.8,-16.9,Under the radar,Fairly rated
+2026-12-22,laravja01,Jake LaRavia,42.2,59.4,-17.2,Hype,Fairly rated
+2026-12-22,millebr02,Brandon Miller,52.7,69.9,-17.2,Stars,Fairly rated
+2026-12-22,wiggian01,Andrew Wiggins,53.5,71.2,-17.7,Stars,Fairly rated
+2026-12-22,barrerj01,RJ Barrett,54.0,71.7,-17.7,Stars,Fairly rated
+2026-12-22,sharpem01,Emanuel Sharp,1.5,19.3,-17.8,Under the radar,Fairly rated
+2026-12-22,barneha02,Harrison Barnes,42.4,60.4,-18.0,Hype,Fairly rated
+2026-12-22,harpero02,Ron Harper Jr.,30.1,48.3,-18.2,Under the radar,Fairly rated
+2026-12-22,turnemy01,Myles Turner,33.9,53.0,-19.1,Hype,Fairly rated
+2026-12-22,aytonde01,Deandre Ayton,34.7,54.2,-19.5,Hype,Fairly rated
+2026-12-22,greenjo02,Josh Green,9.3,29.0,-19.7,Under the radar,Fairly rated
+2026-12-22,smithbr01,Braden Smith,27.8,47.6,-19.8,Under the radar,Fairly rated
+2026-12-22,johnstr03,Tre Johnson,1.0,20.8,-19.8,Under the radar,Fairly rated
+2026-12-22,garlada01,Darius Garland,40.9,61.4,-20.5,Hype,Fairly rated
+2026-12-22,peavymi01,Micah Peavy,2.8,23.7,-20.9,Under the radar,Fairly rated
+2026-12-22,spencpa01,Pat Spencer,17.7,38.8,-21.1,Under the radar,Fairly rated
+2026-12-22,edeyza01,Zach Edey,59.1,80.2,-21.1,Stars,Fairly rated
+2026-12-22,jonesde02,Derrick Jones Jr.,55.3,76.6,-21.3,Stars,Fairly rated
+2026-12-22,wiggiaa01,Aaron Wiggins,43.4,64.8,-21.4,Hype,Fairly rated
+2026-12-22,dunnkr01,Kris Dunn,50.9,72.5,-21.6,Stars,Fairly rated
+2026-12-22,joneshe01,Herbert Jones,3.9,25.7,-21.8,Under the radar,Fairly rated
+2026-12-22,reedjta01,Tarris Reed Jr.,3.3,25.2,-21.9,Under the radar,Fairly rated
+2026-12-22,alvarjo01,Jose Alvarado,35.5,57.6,-22.1,Hype,Fairly rated
+2026-12-22,scheiba01,Baylor Scheierman,61.4,83.8,-22.4,Stars,Fairly rated
+2026-12-22,lendeya01,Yaxel Lendeborg,70.2,92.8,-22.6,Stars,Fairly rated
+2026-12-22,nesmiaa01,Aaron Nesmith,12.9,35.7,-22.8,Under the radar,Fairly rated
+2026-12-22,vandeja01,Jarred Vanderbilt,31.4,54.8,-23.4,Hype,Fairly rated
+2026-12-22,oubreke01,Kelly Oubre Jr.,42.7,66.1,-23.4,Hype,Fairly rated
+2026-12-22,washipj01,P.J. Washington,34.4,58.1,-23.7,Hype,Fairly rated
+2026-12-22,portibo01,Bobby Portis,38.0,62.0,-24.0,Hype,Fairly rated
+2026-12-22,mitchda01,Davion Mitchell,56.3,80.5,-24.2,Stars,Fairly rated
+2026-12-22,smithja04,Jalen Smith,54.2,78.4,-24.2,Stars,Fairly rated
+2026-12-22,wolfda01,Danny Wolf,20.6,45.8,-25.2,Under the radar,Overrated
+2026-12-22,essenno01,Noa Essengue,3.3,28.5,-25.2,Under the radar,Overrated
+2026-12-22,peterda02,Darryn Peterson,48.3,73.8,-25.5,Hype,Overrated
+2026-12-22,pippesc02,Scotty Pippen Jr.,15.9,41.4,-25.5,Under the radar,Overrated
+2026-12-22,watsope01,Peyton Watson,24.2,50.6,-26.4,Hype,Overrated
+2026-12-22,edgecvj01,VJ Edgecombe,58.1,84.8,-26.7,Stars,Overrated
+2026-12-22,demineg01,Egor Dëmin,19.0,46.0,-27.0,Under the radar,Overrated
+2026-12-22,stewais01,Isaiah Stewart,46.3,73.3,-27.0,Hype,Overrated
+2026-12-22,walkeja01,Jabari Walker,17.2,44.5,-27.3,Under the radar,Overrated
+2026-12-22,lavinza01,Zach LaVine,47.3,75.3,-28.0,Hype,Overrated
+2026-12-22,georgky01,Kyshawn George,45.0,73.0,-28.0,Hype,Overrated
+2026-12-22,lopezbr01,Brook Lopez,53.2,81.5,-28.3,Stars,Overrated
+2026-12-22,conwery01,Ryan Conwell,21.1,49.4,-28.3,Under the radar,Overrated
+2026-12-22,drumman01,Andre Drummond,36.0,65.0,-29.0,Hype,Overrated
+2026-12-22,mannte01,Terance Mann,5.9,35.0,-29.1,Under the radar,Overrated
+2026-12-22,cissosi01,Sidy Cissoko,22.9,52.4,-29.5,Hype,Overrated
+2026-12-22,baileac01,Ace Bailey,26.5,56.6,-30.1,Hype,Overrated
+2026-12-22,larsspe01,Pelle Larsson,35.0,65.3,-30.3,Hype,Overrated
+2026-12-22,nembhry01,Ryan Nembhard,4.4,34.7,-30.3,Under the radar,Overrated
+2026-12-22,wilsoca01,Caleb Wilson,32.9,63.2,-30.3,Hype,Overrated
+2026-12-22,monkma01,Malik Monk,24.4,55.0,-30.6,Hype,Overrated
+2026-12-22,kuminjo01,Jonathan Kuminga,45.8,76.9,-31.1,Hype,Overrated
+2026-12-22,mathube01,Bennedict Mathurin,10.5,42.7,-32.2,Under the radar,Overrated
+2026-12-22,huntede01,De'Andre Hunter,9.5,41.9,-32.4,Under the radar,Overrated
+2026-12-22,dortlu01,Luguentz Dort,19.8,53.7,-33.9,Hype,Overrated
+2026-12-22,caldwke01,Kentavious Caldwell-Pope,20.8,55.8,-35.0,Hype,Overrated
+2026-12-22,smartma01,Marcus Smart,16.5,52.2,-35.7,Hype,Overrated
+2026-12-22,middlkh01,Khris Middleton,2.3,38.3,-36.0,Under the radar,Overrated
+2026-12-22,wisemja01,James Wiseman,11.8,47.8,-36.0,Under the radar,Overrated
+2026-12-22,barlodo01,Dominick Barlow,37.3,75.8,-38.5,Hype,Overrated
+2026-12-22,johnsmo01,Morez Johnson Jr.,6.2,45.0,-38.8,Under the radar,Overrated
+2026-12-22,grimequ01,Quentin Grimes,39.8,78.7,-38.9,Hype,Overrated
+2026-12-22,niangge01,Georges Niang,0.5,39.8,-39.3,Under the radar,Overrated
+2026-12-22,derozde01,DeMar DeRozan,39.1,78.7,-39.6,Hype,Overrated
+2026-12-22,bryanca01,Carter Bryant,28.8,68.9,-40.1,Hype,Overrated
+2026-12-22,mccaija01,Jared McCain,21.9,63.0,-41.1,Hype,Overrated
+2026-12-22,bonaad01,Adem Bona,10.3,51.9,-41.6,Hype,Overrated
+2026-12-22,buzelma01,Matas Buzelis,37.0,79.4,-42.4,Hype,Overrated
+2026-12-22,amentna01,Nate Ament,0.8,43.2,-42.4,Under the radar,Overrated
+2026-12-22,reidna01,Naz Reid,40.1,83.0,-42.9,Hype,Overrated
+2026-12-22,murrake02,Keegan Murray,5.4,48.6,-43.2,Under the radar,Overrated
+2026-12-22,risacza01,Zaccharie Risacher,23.1,67.4,-44.3,Hype,Overrated
+2026-12-22,brownmi02,Mikel Brown Jr.,29.3,74.0,-44.7,Hype,Overrated
+2026-12-22,schrode01,Dennis Schröder,14.1,58.9,-44.8,Hype,Overrated
+2026-12-22,strusma01,Max Strus,19.3,65.6,-46.3,Hype,Overrated
+2026-12-22,thompkl01,Klay Thompson,51.9,98.7,-46.8,Stars,Overrated
+2026-12-22,poolejo01,Jordan Poole,41.1,88.2,-47.1,Hype,Overrated
+2026-12-22,gordoaa01,Aaron Gordon,45.2,93.3,-48.1,Hype,Overrated
+2026-12-22,flemiki01,Kingston Flemings,13.4,66.3,-52.9,Hype,Overrated
+2026-12-22,brookdi01,Dillon Brooks,22.1,76.1,-54.0,Hype,Overrated
+2026-12-22,wagleke01,Keaton Wagler,7.7,63.8,-56.1,Hype,Overrated
+2026-12-22,clarkjo01,Jordan Clarkson,7.5,64.3,-56.8,Hype,Overrated
+2026-12-22,kuzmaky01,Kyle Kuzma,18.5,76.3,-57.8,Hype,Overrated
+2026-12-22,fearsje01,Jeremiah Fears,9.8,69.4,-59.6,Hype,Overrated
+2026-12-22,hachiru01,Rui Hachimura,24.9,87.9,-63.0,Hype,Overrated
+2026-12-22,greendr01,Draymond Green,32.6,97.9,-65.3,Hype,Overrated
+2026-12-22,hendesc01,Scoot Henderson,2.6,68.4,-65.8,Hype,Overrated
+2026-12-22,acuffda01,Darius Acuff Jr.,22.4,89.2,-66.8,Hype,Overrated
+2026-12-22,greenja05,Jalen Green,21.1,90.7,-69.6,Hype,Overrated
+2026-12-22,trentga02,Gary Trent Jr.,4.6,74.6,-70.0,Hype,Overrated
+2026-12-22,murrade01,Dejounte Murray,11.1,89.7,-78.6,Hype,Overrated
+2026-12-22,dybanaj01,AJ Dybantsa,7.2,92.5,-85.3,Hype,Overrated
