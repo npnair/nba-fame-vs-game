@@ -1,10 +1,10 @@
 bref_id,wikidata_id,wikipedia_title,instagram_handle,tiktok_handle,media_credits
+duranke01,Q29545,Kevin_Durant,easymoneysniper,,1
 davisan02,Q317008,Anthony_Davis,antdavis23,,4
-curryst01,Q352159,Stephen_Curry,stephencurry30,stephencurry30,1
 greendr01,Q2614593,Draymond_Green,money23green,,1
 antetgi01,Q8991894,Giannis_Antetokounmpo,giannis_an34,giannis_an34,1
 edwaran01,Q60951627,Anthony_Edwards_(basketball),theanthonyedwards_,,1
-duranke01,Q29545,Kevin_Durant,easymoneysniper,,1
+curryst01,Q352159,Stephen_Curry,stephencurry30,stephencurry30,1
 hardeja01,Q136678,James_Harden,jharden13,,0
 barneha02,Q222851,Harrison_Barnes,hbarnes,,0
 bogdabo01,Q245990,Bogdan_Bogdanović_(basketball),bogdanbogdanovic,,0
@@ -18,6 +18,7 @@ goberru01,Q3446792,Rudy_Gobert,rudygobert27,,0
 hardati02,Q5256411,Tim_Hardaway_Jr.,timmyjr10,,0
 grantje01,Q6180570,Jerami_Grant,jeramigrant,,0
 dunnkr01,Q6437162,Kris_Dunn,,,0
+adamsst01,Q7614435,Steven_Adams,,,0
 gordoaa01,Q12058834,Aaron_Gordon,youngheirgordon,,0
 fontesi01,Q12269620,Simone_Fontecchio,,,0
 caldwke01,Q13562909,Kentavious_Caldwell-Pope,caldwellpope,,0
@@ -65,7 +66,6 @@ alexani01,Q56513207,Nickeil_Alexander-Walker,nickeilaw,,0
 greenja05,Q58009130,Jalen_Green,jalen,,0
 dortlu01,Q59209443,Luguentz_Dort,luthebeast,,0
 hayesja02,Q60963199,Jaxson_Hayes,jaxsonhayes,,0
-herroty01,Q61959905,Tyler_Herro,nolimitherro,,0
 achiupr01,Q63112754,Precious_Achiuwa,precious,,0
 halibty01,Q63190352,Tyrese_Haliburton,tyresehaliburton,,0
 claxtni01,Q64010219,Nic_Claxton,nicolasclaxton,,0
@@ -87,6 +87,7 @@ goodwjo01,Q100243211,Jordan_Goodwin,,,0
 harpero02,Q100324395,Ron_Harper_Jr.,,,0
 battlja01,Q100746415,Jamison_Battle,,,0
 blackle01,Q100752182,Leaky_Black,,,0
+bouyeja01,Q100756612,Jamaree_Bouyea,,,0
 braunch01,Q100759022,Christian_Braun,,,0
 cainja01,Q100766917,Jamal_Cain,,,0
 camarto01,Q100767165,Toumani_Camara,,,0
@@ -115,7 +116,6 @@ gonzahu01,Q114453793,Hugo_González_(basketball),,,0
 flaggco01,Q115492038,Cooper_Flagg,cooper_flagg,Cooperflagg,0
 hawkijo01,Q115492226,Jordan_Hawkins,,,0
 blackan01,Q115807227,Anthony_Black_(basketball),,,0
-hendrta01,Q116186160,Taylor_Hendricks,,,0
 buzelma01,Q116407129,Matas_Buzelis,,,0
 castlst01,Q116407174,Stephon_Castle,stephcastle,,0
 colliis01,Q116407910,Isaiah_Collier,isaiahcollier,,0
@@ -149,8 +149,8 @@ dixjo01,Q133464761,Josh_Dix,,,0
 anderch02,Q133691210,Christian_Anderson_Jr.,,,0
 flemiki01,Q136773915,Kingston_Flemings,,,0
 graveal01,Q137888885,Allen_Graves,,,0
-lillada01,Q622308,Damian_Lillard,damianlillard,,3
 jamesle01,Q36159,LeBron_James,kingjames,,13
+lillada01,Q622308,Damian_Lillard,damianlillard,,3
 irvinky01,Q348618,Kyrie_Irving,kyrieirving,,1
 portibo01,Q19667582,Bobby_Portis,bportistime,,1
 nurkiju01,Q115915,Jusuf_Nurkić,bosnianbeast27,,0
@@ -180,7 +180,6 @@ paytoga02,Q19979256,Gary_Payton_II,garydwayne,,0
 murraja01,Q20711111,Jamal_Murray,bemore27,,0
 poeltja01,Q20714917,Jakob_Pöltl,,,0
 monkma01,Q21622110,Malik_Monk,,,0
-robindu01,Q22073886,Duncan_Robinson,,,0
 murrade01,Q24006188,Dejounte_Murray,dejountemurray,,0
 onealro01,Q26106945,Royce_O'Neale,,,0
 jonesde02,Q27048881,Derrick_Jones_Jr.,,,0
@@ -192,7 +191,6 @@ kornelu01,Q28967738,Luke_Kornet,,,0
 kuzmaky01,Q30063347,Kyle_Kuzma,kuz,kuz,0
 mitchdo01,Q30122104,Donovan_Mitchell,spidadmitchell,,0
 landajo01,Q30226340,Jock_Landale,jocklandale,,0
-robinmi01,Q32123497,Mitchell_Robinson,mrobinson23_,,0
 pritcpa01,Q32318040,Payton_Pritchard,paytonpritch3,,0
 okongon01,Q44858580,Onyeka_Okongwu,,,0
 poolejo01,Q50820763,Jordan_Poole,jordan_poole.,,0
@@ -212,6 +210,7 @@ moranja01,Q59656031,Ja_Morant,jamorant,,0
 mcdanja02,Q60950296,Jaden_McDaniels,therealjadenmcdaniels,,0
 jeromty01,Q61660709,Ty_Jerome,tyjerome_,,0
 jonestr01,Q61677596,Tre_Jones,,,0
+herroty01,Q61959905,Tyler_Herro,nolimitherro,,0
 quetane01,Q62072476,Neemias_Queta,,,0
 merrisa01,Q62719191,Sam_Merrill,,,0
 mannte01,Q62764548,Terance_Mann,,,0
@@ -261,13 +260,13 @@ prospol01,Q106818169,Olivier-Maxence_Prosper,omaxprosper,,0
 ikegr01,Q106818239,Graham_Ike,,,0
 murrake02,Q106818294,Keegan_Murray,,,0
 martial01,Q106818320,Alijah_Martin,,,0
+laniech01,Q106818512,Chaz_Lanier,,,0
 kalkbry01,Q106818559,Ryan_Kalkbrenner,11ryank,,0
 ighodos01,Q106818582,Oso_Ighodaro,oso_i,,0
 larsspe01,Q106819095,Pelle_Larsson,,,0
 mcgowbr01,Q107369667,Bryce_McGowens,,,0
 kolekty01,Q108459600,Tyler_Kolek_(basketball),tyler_kolek,,0
 maraad01,Q109314187,Aday_Mara,,,0
-risacza01,Q109669843,Zaccharie_Risacher,,,0
 milleba01,Q110255266,Baba_Miller,,,0
 nembhry01,Q110278938,Ryan_Nembhard,,,0
 millele01,Q112724651,Leonard_Miller_(basketball),leonard.m11,,0
@@ -275,6 +274,7 @@ proctty01,Q112913786,Tyrese_Proctor,,,0
 jacksgg01,Q115492105,GG_Jackson,,,0
 murrakr01,Q115581689,Kris_Murray,,,0
 millebr02,Q115810482,"Brandon_Miller_(basketball,_born_2002)",,,0
+hendrta01,Q116186160,Taylor_Hendricks,,,0
 podzibr01,Q116360316,Brandin_Podziemski,iab_podz,,0
 hollaro01,Q116407941,Ron_Holland_II,_ronhoops,,0
 mccaija01,Q116407947,Jared_McCain,jmac,jaredmccain24,0
@@ -310,6 +310,7 @@ schrode01,Q10862660,Dennis_Schröder,ds17_fg,ds17trickshots,0
 vanvlfr01,Q16236628,Fred_VanVleet,fredvanvleet,,0
 turnemy01,Q17403499,Myles_Turner,turner_myles,,0
 tatumja01,Q21623063,Jayson_Tatum,jaytatum0,,0
+robindu01,Q22073886,Duncan_Robinson,,,0
 wagnemo01,Q22999836,Moritz_Wagner_(basketball),moritz_weasley,,0
 siakapa01,Q23541220,Pascal_Siakam,,,0
 zubaciv01,Q23761524,Ivica_Zubac,,,0
@@ -320,6 +321,7 @@ vandeja01,Q29045021,Jarred_Vanderbilt,jvando_,,0
 trentga02,Q29045079,Gary_Trent_Jr.,gtrentjr2,,0
 youngtr01,Q29045112,Trae_Young,traeyoung,,0
 willizi01,Q29165842,Zion_Williamson,zionwilliamson,,0
+robinmi01,Q32123497,Mitchell_Robinson,mrobinson23_,,0
 shamela01,Q44968365,Landry_Shamet,landry_shamet,,0
 simonan01,Q49692513,Anfernee_Simons,antsimons,,0
 willigr01,Q50363033,Grant_Williams_(basketball),grantwill2,,0
@@ -331,6 +333,7 @@ wisemja01,Q55614905,James_Wiseman,,,0
 smithja04,Q56250275,Jalen_Smith,,,0
 whiteco01,Q58494697,Coby_White,,,0
 stewais01,Q61173132,Isaiah_Stewart,,,0
+vincega01,Q61989472,Gabe_Vincent,,,0
 watfotr01,Q63199388,Trendon_Watford,,,0
 willizi02,Q65929905,Ziaire_Williams,,,0
 strusma01,Q65952023,Max_Strus,maxstrus,,0
@@ -340,6 +343,7 @@ toppiob01,Q75060241,Obi_Toppin,obitoppin_1,,0
 vassede01,Q82831692,Devin_Vassell,devin_vassell,,0
 suggsja01,Q82831721,Jalen_Suggs,,,0
 willipa01,Q85792426,Patrick_Williams_(basketball),,,0
+thomaca02,Q96374318,Cam_Thomas,,,0
 willima07,Q97359395,Mark_Williams_(basketball),,,0
 wiggiaa01,Q98686661,Aaron_Wiggins,,,0
 smithja05,Q100268254,Jabari_Smith_Jr.,,,0
@@ -363,6 +367,7 @@ sandeko01,Q106818762,Kobe_Sanders,,,0
 walkeja01,Q106818889,Jabari_Walker,,,0
 santogu01,Q107093740,Gui_Santos,,,0
 sharpsh01,Q108435173,Shaedon_Sharpe,,,0
+risacza01,Q109669843,Zaccharie_Risacher,,,0
 rolliry01,Q112581331,Ryan_Rollins,_moneyballry,,0
 willija07,Q112687854,"Jaylin_Williams_(basketball,_born_2002)",thejaylinwilliams_,,0
 thompam01,Q114413486,Amen_Thompson,,,0
