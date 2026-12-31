@@ -1,15 +1,14 @@
 bref_id,wikidata_id,wikipedia_title,instagram_handle,tiktok_handle,media_credits
+duranke01,Q29545,Kevin_Durant,easymoneysniper,,1
 davisan02,Q317008,Anthony_Davis,antdavis23,,4
 greendr01,Q2614593,Draymond_Green,money23green,,1
 antetgi01,Q8991894,Giannis_Antetokounmpo,giannis_an34,giannis_an34,1
 edwaran01,Q60951627,Anthony_Edwards_(basketball),theanthonyedwards_,,1
 curryst01,Q352159,Stephen_Curry,stephencurry30,stephencurry30,1
-duranke01,Q29545,Kevin_Durant,easymoneysniper,,1
 hardeja01,Q136678,James_Harden,jharden13,,0
 barneha02,Q222851,Harrison_Barnes,hbarnes,,0
 bogdabo01,Q245990,Bogdan_Bogdanović_(basketball),bogdanbogdanovic,,0
 batumni01,Q352114,Nicolas_Batum,nicbatum88,,0
-derozde01,Q456374,DeMar_DeRozan,demar_derozan,,0
 drumman01,Q493115,Andre_Drummond,,andredrummond,0
 butleji01,Q498348,Jimmy_Butler,jimmybutler,jimmybutler,0
 georgpa01,Q973121,Paul_George,ygtrece,,0
@@ -113,6 +112,7 @@ barlodo01,Q112625459,Dominick_Barlow,,,0
 diawamo01,Q114442568,Mohamed_Diawara,,,0
 gonzahu01,Q114453793,Hugo_González_(basketball),,,0
 flaggco01,Q115492038,Cooper_Flagg,cooper_flagg,Cooperflagg,0
+hawkijo01,Q115492226,Jordan_Hawkins,,,0
 blackan01,Q115807227,Anthony_Black_(basketball),,,0
 buzelma01,Q116407129,Matas_Buzelis,,,0
 castlst01,Q116407174,Stephon_Castle,stephcastle,,0
@@ -150,9 +150,10 @@ anderch02,Q133691210,Christian_Anderson_Jr.,,,0
 flemiki01,Q136773915,Kingston_Flemings,,,0
 graveal01,Q137888885,Allen_Graves,,,0
 jamesle01,Q36159,LeBron_James,kingjames,,13
-lillada01,Q622308,Damian_Lillard,damianlillard,,3
 irvinky01,Q348618,Kyrie_Irving,kyrieirving,,1
+lillada01,Q622308,Damian_Lillard,damianlillard,,3
 portibo01,Q19667582,Bobby_Portis,bportistime,,1
+jordade01,Q60478,DeAndre_Jordan,deandre,,1
 nurkiju01,Q115915,Jusuf_Nurkić,bosnianbeast27,,0
 lopezbr01,Q460131,Brook_Lopez,,,0
 horfoal01,Q521931,Al_Horford,al_horford,,0
@@ -273,7 +274,6 @@ konanya01,Q111511684,Yanic_Konan_Niederhäuser,,,0
 millele01,Q112724651,Leonard_Miller_(basketball),leonard.m11,,0
 proctty01,Q112913786,Tyrese_Proctor,,,0
 jacksgg01,Q115492105,GG_Jackson,,,0
-hawkijo01,Q115492226,Jordan_Hawkins,,,0
 murrakr01,Q115581689,Kris_Murray,,,0
 millebr02,Q115810482,"Brandon_Miller_(basketball,_born_2002)",,,0
 hendrta01,Q116186160,Taylor_Hendricks,,,0
